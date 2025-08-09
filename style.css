@@ -1,0 +1,330 @@
+*{
+    margin-top: 0px;
+    margin-left: 0px;
+    margin-right: 0px;
+}
+.navbar{
+    background-color: rgb(0,0,0);
+    padding-left: 20px;
+    position: fixed;
+    width: 100%;
+}
+.navdiv{
+  display: flex; align-items: center;
+}
+li{
+    display: inline-block;
+    color: white;
+}
+.logo{
+    display: inline-block;
+    margin-top: 15px;
+    border: 1px solid #009688;
+    background-color: #009688;
+    width: 50px;
+    margin-left: 0px;
+}
+.nav-items1{
+    display: inline-block;
+    border: 2px solid black;
+
+}
+.nav-items2{
+    display: inline-block;
+     border: 2px solid black;
+}
+.nav-items3{
+    display: inline-block;
+     border: 2px solid black;
+}
+.nav-items4{
+    display: inline-block;
+    border: 2px solid black;
+}
+.nav-items5{
+    display: inline-block;
+    border: 2px solid black;
+}
+.search{
+    display: inline-block;
+    margin-left: 1100px;
+    img{
+    display: inline-block;
+    width: 20px;
+    height: 20px;
+}
+}
+.background-image{
+    img{
+    width: 100%;
+    height: 600px;
+    }
+}
+.head{
+    margin-top: 70px;
+    h4{
+        text-align: center;
+        font-size: xx-large;
+        font-family:Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    }
+    p{
+        text-align: center;
+        font-style: italic;
+    }
+}
+.teammate1-img{
+    margin-top: 50px;
+    display: inline-block;
+    width: 200px;
+    margin-left: 100px;
+    margin-bottom: 150px;
+    img{
+        border-radius: 50%;
+        width: 200px;
+    }
+    h4{
+        padding-top: 50px;
+        text-align: center;
+    }
+    p{
+        text-align: center;
+    }
+
+}
+.teammate2-img{
+    display: inline-block;
+    width: 200px;
+    margin-left: 150px;
+     img{
+        border-radius: 50%;
+        width: 200px;
+    }
+     h4{
+        padding-top: 50px;
+        text-align: center;
+    }
+    p{
+        text-align: center;
+    }
+}
+.teammate3-img{
+    display: inline-block;
+    width: 200px;
+    margin-left: 150px;
+     img{
+        border-radius: 50%;
+        width: 200px;
+    }
+     h4{
+        padding-top: 50px;
+        text-align: center;
+    }
+    p{
+        text-align: center;
+    }
+}
+.teammate4-img{
+    display: inline-block;
+    width: 200px;
+    margin-left: 150px;
+     img{
+        border-radius: 50%;
+        width: 200px;
+    }
+     h4{
+        padding-top: 50px;
+        text-align: center;
+    }
+    p{
+        text-align: center;
+    }
+}
+.work{
+    width: 100%;
+    height: 600px;
+    background-color: #333333;
+    display: inline-block;
+}
+.workcomponent1{
+    display: inline-block;
+    width: 300px;
+    margin-left: 30px;
+    margin-top: 70px;
+    h5,p{
+        color: white;
+    }
+    p{
+        margin-top: 10px;
+    }
+    h5{
+        font-size: x-large;
+    }
+}
+.workcomponent2{
+    display: inline-block;
+    width: 300px;
+    margin-left: 30px;
+    margin-top: 50px;
+    img{
+        width: 300px;
+        height: 200px;
+    }
+    .customer1{
+        padding-top: 0px;
+        background-color: white;
+    }
+}
+.workcomponent3{
+  display: inline-block;
+    width: 300px;
+    margin-left: 30px;
+    margin-top: 50px;
+    img{
+        width: 300px;
+        height: 200px;
+    }
+    .customer1{
+        padding-top: 0px;
+        background-color: white;
+    }
+}
+.workcomponent4{
+   display: inline-block;
+    width: 300px;
+    margin-left: 30px;
+    margin-top: 50px;
+    img{
+        width: 300px;
+        height: 200px;
+    }
+    .customer1{
+        padding-top: 0px;
+        background-color: white;
+    }
+}
+.pricing{
+    h3{
+        margin-top: 50px;
+        text-align: center;
+        font-size: xx-large;
+    }
+    p{
+        font-size: center;
+        font-style: italic;
+        text-align: center;
+    }
+}
+.prices{
+    width: 100%;
+    height: 400px;
+    display: inline-block;
+}
+.pricecomponent1{
+    border: 1px solid black;
+    display: inline-block;
+    width: 300px;
+    margin-left: 150px;
+    height: 400px;
+    h4{
+        text-align: center;
+        background-color: black;
+        color: white;
+        padding-top: 20px;
+        height: 30px;
+        padding-bottom: 20px;
+        font-size: x-large;
+    }
+    button{
+        margin-left: 120px;
+        align-items: center;
+        height: 40px;
+        background-color: #009688;
+    }
+}
+.pricecomponent2{
+    border: 1px solid black;
+    display: inline-block;
+    width: 300px;
+    margin-left: 150px;
+    height: 400px;
+    h4{
+        text-align: center;
+        background-color: #333333;
+        color: white;
+        padding-top: 20px;
+        height: 30px;
+        padding-bottom: 20px;
+        font-size: x-large;
+    }
+    button{
+        margin-left: 120px;
+        align-items: center;
+         height: 40px;
+        background-color: #009688;
+    }
+}
+.pricecomponent3{
+    border: 1px solid black;
+    display: inline-block;
+    width: 300px;
+    margin-left: 150px;
+    height: 400px;
+    h4{
+        text-align: center;
+        background-color: black;
+        color: white;
+        padding-top: 20px;
+        height: 30px;
+        padding-bottom: 20px;
+        font-size: x-large;
+    }
+    button{
+        margin-left: 120px;
+        align-items: center;
+        height: 40px;
+        background-color: #009688;
+    }
+}
+.contactus{
+    background-color: rgb(214, 204, 204);
+    height: 400px;
+    width: 100%;
+    margin-top: 50px;
+    display: inline-block;
+}
+.details{
+    display: inline-block;
+    width: 300px;
+    height: 400px;
+    h4{
+        padding-top: 20px;
+        font-size: larger;
+    }
+    h6{
+        font-size: medium;
+        padding-left: 20px;
+    }
+    p{
+        padding-left: 30px;
+        font-size: medium;
+    }
+}
+.form{
+     display: inline-block;
+     margin-left: 900px;
+      width: 300px;
+    height: 400px;
+      margin-top: 20px;
+}
+.image{
+    margin-top: 0px;
+  img{
+    width: 100%;
+    height: 600px;
+  }
+}
+.links{
+    border: 1px solid black;
+    height: 300px;
+    background-color: black;
+}
