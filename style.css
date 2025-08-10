@@ -27,23 +27,42 @@ li{
 .nav-items1{
     display: inline-block;
     border: 2px solid black;
-
+    li:hover{
+        background-color: white;
+        color: black;
+     }
 }
 .nav-items2{
     display: inline-block;
      border: 2px solid black;
+     li:hover{
+        background-color: white;
+        color: black;
+     }
 }
 .nav-items3{
     display: inline-block;
      border: 2px solid black;
+     li:hover{
+        background-color: white;
+        color: black;
+     }
 }
 .nav-items4{
     display: inline-block;
     border: 2px solid black;
+    li:hover{
+        background-color: white;
+        color: black;
+     }
 }
 .nav-items5{
     display: inline-block;
     border: 2px solid black;
+    li:hover{
+        background-color: white;
+        color: black;
+     }
 }
 .search{
     display: inline-block;
@@ -240,6 +259,9 @@ li{
         height: 40px;
         background-color: #009688;
     }
+    button:hover{
+        background-color: white;
+    }
 }
 .pricecomponent2{
     border: 1px solid black;
@@ -262,6 +284,9 @@ li{
          height: 40px;
         background-color: #009688;
     }
+    button:hover{
+        background-color: white;
+    }
 }
 .pricecomponent3{
     border: 1px solid black;
@@ -283,6 +308,9 @@ li{
         align-items: center;
         height: 40px;
         background-color: #009688;
+    }
+    button:hover{
+        background-color: white;
     }
 }
 .contactus{
@@ -327,4 +355,84 @@ li{
     border: 1px solid black;
     height: 300px;
     background-color: black;
+}
+.links{
+    display: inline-block;
+    width: 100%;
+
+}
+.link-contain1{
+    color: white;
+    margin-left: 700px;
+    margin-top: 50px;
+}
+.link-contain2{
+    display: inline-block;
+    margin-left: 600px;
+    img{
+        width: 30px;
+        height: 30px;
+    }
+    button{
+        background-color: #009688;
+    }
+    button:hover{
+        background-color: white;
+    }
+}
+.link-contain3{
+    display: inline-block;
+    margin-left: 10px;
+     img{
+        width: 30px;
+        height: 30px;
+    }
+    button{
+        background-color: #009688;
+    }
+    button:hover{
+        background-color: white;
+    }
+}
+.link-contain4{
+    display: inline-block;
+    margin-left: 10px;
+     img{
+        width: 30px;
+        height: 30px;
+    }
+    button{
+        background-color: #009688;
+    }
+    button:hover{
+        background-color: white;
+    }
+}
+.link-contain5{
+    display: inline-block;
+    margin-left: 10px;
+     img{
+        width: 30px;
+        height: 30px;
+    }
+    button{
+        background-color: #009688;
+    }
+    button:hover{
+        background-color: white;
+    }
+}
+.link-contain6{
+    display: inline-block;
+    margin-left: 10px;
+     img{
+        width: 30px;
+        height: 30px;
+    }
+    button{
+        background-color: #009688;
+    }
+    button:hover{
+        background-color: white;
+    }
 }
